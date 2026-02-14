@@ -1,0 +1,108 @@
+nav {
+    background: #285dd0;
+    display: flex;
+    justify-content: space-around;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+nav ul {
+    list-style: none;
+    display: flex;
+}
+nav ul li {
+    font-weight: bolder;
+    margin-right: 15px;
+}
+nav ul li a {
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    font-size: 25px;
+}
+.information{
+    background: rgb(114, 191, 238);
+    color: rgb(0, 0, 0);
+    text-align: center;
+    padding: 55px 0;
+}
+.information p {
+    width: 50%;
+    margin: 0 auto;
+    font-size: 20px;
+    font-weight: bold;
+}
+.information h1 {
+    font-weight: bold;
+    font-size: 35px;
+}
+.text {
+    text-align: center;
+}
+.novina img{
+    width: 400px;
+    margin-left: 10px;
+    margin-top: 25px;
+}
+.novina article {
+    display: flex;
+    align-items: flex-start;
+    margin: 50px auto;
+}
+.novina article h2 {
+    width: 70%;
+    margin-right:20px;
+    font-weight: bold;
+}
+.novina article h3 {
+    width: 70%;
+    margin-left:20px;
+}
+.novina {
+    display: flex;
+    align-items: center;
+    margin-left: 12%;
+}
+.site-footer {
+    background-color: rgb(114, 191, 238);
+    padding: 40px 0;
+}
+
+.footer-container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-links h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+    color: #000;
+}
+
+.footer-links ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-links ul li {
+    margin-bottom: 12px;
+}
+
+.footer-links ul li a {
+    text-decoration: none;
+    font-size: 22px;
+    color: #000;
+    transition: 0.3s;
+}
+
+.footer-links ul li a:hover {
+    color: #ffffff;
+}
+
+.footer-logo img {
+    max-width: 280px;
+    height: auto;
+}
